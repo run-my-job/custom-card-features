@@ -1,18 +1,9 @@
 name: HACS Action
 
-on:
-  push:
-    branches:
-      - main
-  release:
-    types: [published]
-  pull_request:
-  schedule:
-    - cron: '0 0 * * *'
-
+on: push
 jobs:
   validate:
-    runs-on: 'ubuntu-latest'
+    runs-on: 'puzl-ubuntu-latest'
     steps:
       - name: Checkout v3
         uses: 'actions/checkout@v3'
